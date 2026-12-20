@@ -6,7 +6,7 @@
 
 ## What's in this repo
 
-- [`recipes/ffmpeg-recipes.md`](recipes/ffmpeg-recipes.md) — 16 tested-style local FFmpeg recipes for trimming, resizing, cropping, 60fps interpolation, audio extraction, watermarks, GIFs, and more.
+- [`recipes/ffmpeg-recipes.md`](recipes/ffmpeg-recipes.md) — 16 practical local FFmpeg recipes for trimming, resizing, cropping, 60fps interpolation, audio extraction, watermarks, GIFs, and more.
 - [`docs/free-vs-ai-tools.md`](docs/free-vs-ai-tools.md) — a clear map of Video Artisan's 13 tools across free local browser utilities and cloud AI Studio features, with links to each live tool.
 
 ## About Video Artisan
